@@ -75,7 +75,7 @@ export default function Home() {
     <div className="topic-marquee">{topics.map((item)=> <Link href={item.href} key={item.href}>{item.title}</Link>)}</div>
 
     <section className="editor-pick">
-      <div className="editor-pick-image"><EditorialImage src="/sections/editor.svg-pick" alt="منظره‌ای آرام در نور صبح" /></div>
+      <div className="editor-pick-image"><EditorialImage src="/sections/editor-pick.svg" alt="منظره‌ای آرام در نور صبح" /></div>
       <div className="editor-pick-copy"><span className="section-kicker">A NOTE FROM THE EDITOR <i/></span><span className="pick-number">01 / EDITOR'S LETTER</span><h2>دانستن، وقتی زیباست<br/>که به <em>زندگی راه پیدا کند.</em></h2><p>این مجله از یک علاقه آغاز شده است: فهم دقیق‌تر انسان، جهان و معنایی که در میان تجربه‌های روزمره جست‌وجو می‌کنیم. اینجا دانش را به گفت‌وگو با زندگی دعوت می‌کنیم.</p><Link href="/about" className="underlined-link">آشنایی با جهان مجله <ArrowLeft size={16}/></Link></div>
     </section>
 
@@ -94,9 +94,9 @@ export default function Home() {
 
     <section className="shop-story section-block"><div className="section-heading"><div><span className="section-kicker">THE STUDIO & SHOP <i/></span><h2>چیزهایی برای <em>ساختن و نوشتن</em></h2></div><Link href="/shop" className="underlined-link">رفتن به فروشگاه <ArrowLeft size={16}/></Link></div>
       <div className="shop-story-grid">
-        <Link href="/shop" className="shop-feature"><EditorialImage src="/sections/shop.svg-planner" alt="دفتر و پلنر روی میز" /><span className="shop-feature-tag">01 — PLANNERS</span><div><span>برای روزهایی آگاهانه‌تر</span><h3>دفترها و پلنرها</h3></div></Link>
-        <Link href="/shop" className="shop-side"><EditorialImage src="/sections/shop.svg-books" alt="کتاب‌ها و مطالعه"/><span className="shop-feature-tag">02 — BOOKS</span><h3>کتاب و آثار تألیفی</h3></Link>
-        <Link href="/shop" className="shop-side"><EditorialImage src="/sections/shop.svg-learning" alt="نوشتن و یادداشت برداری"/><span className="shop-feature-tag">03 — LEARNING</span><h3>فایل‌ها و دوره‌های آموزشی</h3></Link>
+        <Link href="/shop" className="shop-feature"><EditorialImage src="/sections/shop-planner.svg" alt="دفتر و پلنر روی میز" /><span className="shop-feature-tag">01 — PLANNERS</span><div><span>برای روزهایی آگاهانه‌تر</span><h3>دفترها و پلنرها</h3></div></Link>
+        <Link href="/shop" className="shop-side"><EditorialImage src="/sections/shop-books.svg" alt="کتاب‌ها و مطالعه"/><span className="shop-feature-tag">02 — BOOKS</span><h3>کتاب و آثار تألیفی</h3></Link>
+        <Link href="/shop" className="shop-side"><EditorialImage src="/sections/shop-learning.svg" alt="نوشتن و یادداشت برداری"/><span className="shop-feature-tag">03 — LEARNING</span><h3>فایل‌ها و دوره‌های آموزشی</h3></Link>
       </div>
     </section>
 
